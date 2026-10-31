@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Yonghao_Yang_CV_202607</title>
+<title>Yonghao_Yang_CV_202610</title>
 <style>
-  @page { size: A4; margin: 18mm 20mm; }
+  @page { size: A4; margin: 12mm 15mm; }
   body {
     font-family: "Times New Roman", Times, serif;
-    font-size: 10.5pt;
+    font-size: 10pt;
     line-height: 1.32;
     color: #1a1a1a;
     max-width: 780px;
@@ -16,15 +16,16 @@
   }
   h1 {
     text-align: center;
-    font-size: 26pt;
+    font-size: 24pt;
     font-weight: 700;
     margin: 0 0 6px 0;
+    line-height: 1.12;
     letter-spacing: 0.5px;
   }
   .contact {
     text-align: center;
-    font-size: 10pt;
-    margin-bottom: 16px;
+    font-size: 9.8pt;
+    margin-bottom: 4px;
     color: #333;
   }
   h2 {
@@ -33,7 +34,7 @@
     color: #2f5b4e;
     letter-spacing: 2px;
     border-bottom: 1.2px solid #2f5b4e;
-    padding-bottom: 3px;
+    padding-bottom: 2px;
     margin: 14px 0 7px 0;
     text-transform: uppercase;
   }
@@ -44,85 +45,97 @@
     font-weight: 600;
   }
   .entry-head .right { font-style: italic; font-weight: 400; }
-  .meta { margin: 2px 0 4px 0; }
-  ul { margin: 3px 0 7px 20px; padding: 0; }
-  li { margin: 1px 0; }
+  .meta { margin: 3px 0 5px 0; }
+  ul { margin: 4px 0 8px 20px; padding: 0; }
+  li { margin: 2px 0; }
   .skills-row { display: flex; margin: 3px 0; }
   .skills-row .k { width: 130px; font-weight: 700; }
   .skills-row .v { flex: 1; }
   .awards-row { display: flex; margin: 3px 0; }
   .awards-row .k { width: 298px; font-weight: 700; }
   .awards-row .v { flex: 1; }
+
   a { color: #1a4a8a; text-decoration: none; }
+
+  /* print pagination: no orphaned headings, no bullets split mid-sentence */
+  @media print {
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    h2 { break-after: avoid; }
+    .entry-head { break-after: avoid; }
+    li { break-inside: avoid; }
+  }
 </style>
 </head>
 <body>
 
 <h1>Yonghao Yang</h1>
 <div class="contact">
-  2023302061214@whu.edu.cn &nbsp;|&nbsp; WeChat: yyh142857369 &nbsp;|&nbsp; GitHub: miracleyang-dev
+  2023302061214@whu.edu.cn &nbsp;|&nbsp; WeChat: yyh142857369 &nbsp;|&nbsp; GitHub: miracleyang-dev &nbsp;|&nbsp; Generative AI
 </div>
 
 <h2>Education</h2>
 <div class="entry-head">
-  <span>Wuhan University, School of Mathematics and Statistics</span>
-  <span class="right">Expected Jun 2027</span>
+  <span>The Chinese University of Hong Kong, Department of Statistics</span>
+  <span class="right">Aug 2027 entry</span>
 </div>
-<div class="meta"><b>Major:</b> Data Science and Big Data Technology</div>
+<div class="meta"><b>PhD in Statistics</b> &mdash; supervisor confirmed; formal admission in progress</div>
+
+<div class="entry-head" style="margin-top:8px;">
+  <span>Wuhan University, School of Mathematics and Statistics</span>
+  <span class="right">Sep 2023 &ndash; Jun 2027 (expected)</span>
+</div>
+<div class="meta"><b>Major:</b> Data Science and Big Data Technology (BSc)</div>
 <div class="meta"><b>Major GPA:</b> 93.8/100 (3.92/4.0) &nbsp;&nbsp;&nbsp; <b>Major Rank:</b> 1/63</div>
-<div class="meta"><b>Selected Coursework:</b> Mathematical Analysis (91), Advanced Algebra (96), Numerical Algebra (94), Real Analysis (94), Differential Equations (93), Probability (99), Statistics (97), Numerical Analysis (100), Data Structures (98), Python (96), Machine Learning (90), Neural Networks (98).</div>
+<div class="meta"><b>Coursework:</b> Probability (99), Statistics (97), Numerical Analysis (100), Real Analysis (94), Neural Networks (98).</div>
 
 <h2>Research Experience</h2>
 
 <div class="entry-head">
-  <span>Score, Flow &amp; Drifting Generative Models</span>
+  <span>Independent Study: Score, Flow &amp; Drifting Models</span>
   <span class="right">Jul 2026 &ndash; Aug 2026</span>
 </div>
 <ul>
-  <li>Reading key papers from NCSN and DDPM to Score-SDE, Flow Matching, and Drifting.</li>
-  <li>Deriving the underlying SDE/ODE formulations by hand for a deeper understanding.</li>
+  <li>Read NCSN, DDPM, Score-SDE, Flow Matching and Drifting, tracing how one denoising objective is re-derived under different assumptions; derived the forward / reverse-time SDEs, the probability-flow ODE and the continuity equation, checking each step against the papers.</li>
+  <li>Reproduced 1-D / 2-D toy samplers for Euler&ndash;Maruyama and probability-flow ODE, comparing discretisation error and sampling cost.</li>
 </ul>
 
 <div class="entry-head">
-  <span>Neural Models for NLP</span>
+  <span>Sexism Detection in Chinese Social Media</span>
   <span class="right">Feb 2026 &ndash; Apr 2026</span>
 </div>
 <ul>
-  <li>Sentiment-analysis pipelines across N-gram, RNN, LSTM, Transformer, BERT with ablation study.</li>
-  <li>Proposed CMLG multi-feature fusion with attention + LLM voting; improves macro F1. [<a href="https://doi.org/10.5281/zenodo.21104764">DOI</a>] [<a href="https://github.com/miracleyang-dev/cmlg-sexism-detection">code</a>]</li>
+  <li>Built a unified SWSR pipeline (text normalisation, pinyin / wubi features, stratified splits, fixed seeds) and benchmarked N-gram, RNN, LSTM, Transformer and BERT on macro F1, with feature and classifier ablations.</li>
+  <li>Traced the bottleneck to annotation noise: three LLMs re-annotated every sample with majority-vote arbitration, compared on the original and cleaned corpora; after cleaning, BERT macro F1 rose from 0.7824 to 0.9007 (+11.8 pp), and pinyin / wubi became the best configuration.</li>
+  <li>Designed CMLG (CKBERT, BGE, pinyin and wubi embeddings &rarr; additive attention &rarr; Bi-GRU). Sole-author preprint, Zenodo 2026, DOI <a href="https://doi.org/10.5281/zenodo.21104764">10.5281/zenodo.21104764</a>.</li>
 </ul>
 
 <div class="entry-head">
-  <span>Spatial Multi-omics with Deep Learning</span>
+  <span>Deep Learning for Spatial Multi-omics</span>
   <span class="right">Oct 2025 &ndash; Jan 2026</span>
 </div>
 <ul>
-  <li>Benchmarked GNN, VAE, GAN on single-cell and bulk RNA-seq in a unified PyTorch pipeline.</li>
-  <li>Explored self-supervised, contrastive, and distillation objectives for spatial multi-omics alignment.</li>
-</ul>
-
-<h2>Open-Source Projects</h2>
-<ul>
-  <li><b>machine-learning-handbook</b> &mdash; Knowledge base of DL fundamentals and math prerequisites. [<a href="https://github.com/miracleyang-dev/machine-learning-handbook">code</a>]</li>
-  <li><b>basic-algorithms</b> &mdash; C++ templates for DP, graph, string, and number-theory algorithms. [<a href="https://github.com/miracleyang-dev/basic-algorithms">code</a>]</li>
-  <li><b>bomb-cat-game</b> &mdash; Original card-battle game built with Python and Pygame. [<a href="https://github.com/miracleyang-dev/bomb-cat-game">code</a>]</li>
+  <li>Surveyed ResNet (image encoding), GNN (spatial adjacency), VAE (latent representation) and GAN (cross-modal translation) in spatial multi-omics, and how self-supervised, contrastive and distillation objectives are adapted to this setting.</li>
+  <li>Reproduced selected papers under one PyTorch data and training pipeline, checking each reported metric and recording any deviation and its plausible cause.</li>
+  <li>Benchmarked GNN / VAE / GAN on single-cell and bulk RNA-seq under shared splits and evaluation code, reporting performance together with failure modes in a comparison report.</li>
 </ul>
 
 <h2>Awards &amp; Competitions</h2>
 <div class="awards-row"><span class="k">National Scholarship</span><span class="v">Ministry of Education, 2025</span></div>
-<div class="awards-row"><span class="k">Electrician Cup (Mathematical Modeling)</span><span class="v">National First Prize, 2026</span></div>
-<div class="awards-row"><span class="k">Second-Class University Scholarship</span><span class="v">Wuhan University, 2026</span></div>
+<div class="awards-row"><span class="k">Diangong Cup (Mathematical Modeling)</span><span class="v">National First Prize, 2026</span></div>
+<div class="awards-row"><span class="k">Lanqiao Cup (Algorithm Design)</span><span class="v">Provincial First Prize, National Third Prize, 2025</span></div>
+<div class="awards-row"><span class="k">First-Class Academic Scholarship</span><span class="v">Wuhan University, 2025</span></div>
 <div class="awards-row"><span class="k">Outstanding Student</span><span class="v">Wuhan University, 2026</span></div>
-<div class="awards-row"><span class="k">First-Class University Scholarship</span><span class="v">Wuhan University, 2025</span></div>
-<div class="awards-row"><span class="k">Merit Student</span><span class="v">Wuhan University, 2025</span></div>
-<div class="awards-row"><span class="k">Lanqiao Cup (Algorithm Design)</span><span class="v">Provincial First Prize and National Third Prize, 2025</span></div>
-<div class="awards-row"><span class="k">University-level Outstanding Dormitory Head</span><span class="v">Wuhan University, 2025</span></div>
 
-<h2>Technical Skills</h2>
-<div class="skills-row"><span class="k">Programming</span><span class="v">Python, C / C++, R</span></div>
-<div class="skills-row"><span class="k">ML / DL</span><span class="v">PyTorch, NumPy, Pandas, scikit-learn</span></div>
-<div class="skills-row"><span class="k">Tools</span><span class="v">Git, LaTeX, Markdown, MkDocs</span></div>
-<div class="skills-row"><span class="k">English</span><span class="v">CET-4, CET-6, IELTS 6.5 (all bands ≥6.0)</span></div>
+<h2>Skills &amp; Languages</h2>
+<div class="skills-row"><span class="k">Programming</span><span class="v">Python, C / C++, R, SQL</span></div>
+<div class="skills-row"><span class="k">ML / DL</span><span class="v">PyTorch, scikit-learn, NumPy, Pandas, Matplotlib</span></div>
+<div class="skills-row"><span class="k">Tools</span><span class="v">Git, LaTeX, Jupyter, Markdown</span></div>
+<div class="skills-row"><span class="k">Languages</span><span class="v">IELTS 6.5 (all bands &ge; 6.0)</span></div>
 
 </body>
 </html>

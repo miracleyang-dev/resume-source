@@ -2,14 +2,14 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>杨永豪_武汉大学_简历</title>
+<title>杨永豪_简历_202610</title>
 <style>
-  @page { size: A4; margin: 16mm 18mm; }
+  @page { size: A4; margin: 12mm 15mm; }
   * { box-sizing: border-box; }
   body {
     font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "SimSun", sans-serif;
     font-size: 10.5pt;
-    line-height: 1.6;
+    line-height: 1.48;
     color: #222;
     max-width: 820px;
     margin: 20px auto;
@@ -23,8 +23,8 @@
     grid-template-columns: 1.2fr 2fr auto;
     gap: 22px;
     align-items: center;
-    padding-bottom: 12px;
-    margin-bottom: 6px;
+    padding-bottom: 10px;
+    margin-bottom: 4px;
     border-bottom: 3px double #b48a5c;
   }
   .name-block .cn {
@@ -41,27 +41,27 @@
     margin-top: 2px;
   }
   .contact { font-size: 10pt; color: #333; }
-  .contact .line { margin: 2px 0; word-break: break-all; }
+  .contact .line { margin: 2px 0; }
   .contact .label {
     display: inline-block;
-    width: 46px;
+    width: 58px;
     color: #8a6a3e;
     font-weight: 600;
   }
   .photo {
-    width: 92px;
-    height: 120px;
+    width: 80px;
+    height: 104px;
     object-fit: cover;
     border: 1px solid #d4b78a;
     box-shadow: 0 1px 4px rgba(120, 80, 30, 0.15);
   }
 
-  section { margin-top: 15px; }
+  section { margin-top: 14px; }
   h2 {
     font-size: 12pt;
     color: #3a2a12;
     margin: 0 0 6px 0;
-    padding-bottom: 3px;
+    padding-bottom: 2px;
     border-bottom: 1px solid #8a6a3e;
     display: flex;
     align-items: center;
@@ -72,13 +72,6 @@
     color: #b48a5c;
     margin-right: 6px;
     font-size: 10pt;
-  }
-  h2::after {
-    content: none;
-  }
-
-  @media print {
-    h2 { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
 
   .item { margin: 6px 0 4px 0; }
@@ -93,25 +86,25 @@
     color: #7a6a4e;
     font-size: 10pt;
   }
-  ul { margin: 3px 0 4px 22px; padding: 0; }
-  li { margin: 1px 0; }
+  ul { margin: 2px 0 4px 22px; padding: 0; }
+  li { margin: 2px 0; }
 
   .edu-line { margin: 2px 0; }
   .edu-line b { color: #3a2a12; }
   .courses { margin-top: 2px; }
   .course-chip {
     display: inline-block;
-    padding: 1px 8px;
-    margin: 3px 4px 0 0;
+    padding: 1px 7px;
+    margin: 3px 3px 0 0;
     background: #fbf5ec;
     border: 1px solid #e5d3b2;
     border-radius: 12px;
-    font-size: 9.8pt;
+    font-size: 9.5pt;
     color: #4a3a1f;
     white-space: nowrap;
   }
   .course-chip .sc {
-    color: #b48a5c;
+    color: #8a6a3e;
     font-weight: 700;
     margin-left: 4px;
   }
@@ -124,7 +117,7 @@
     padding: 0;
   }
   .award .yr {
-    color: #b48a5c;
+    color: #8a6a3e;
     font-weight: 700;
     font-family: "Georgia", serif;
   }
@@ -162,6 +155,21 @@
   }
 
   a { color: #8a5a1c; text-decoration: none; border-bottom: 1px dotted #b48a5c; }
+
+  /* 打印：标题不落单，条目不被从句子中间截断 */
+  @media print {
+    body {
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    section { break-inside: auto; }
+    h2 { break-after: avoid; }
+    .item-head { break-after: avoid; }
+    .item, .award { break-inside: avoid; }
+    li { break-inside: avoid; }
+  }
 </style>
 </head>
 <body>
@@ -172,35 +180,40 @@
     <div class="en">Yang Yonghao</div>
   </div>
   <div class="contact">
-    <div class="line"><span class="label">院校</span>武汉大学 · 数学与统计学院</div>
-    <div class="line"><span class="label">邮箱</span><span>2023302061214</span>&#64;<span>whu.edu.cn</span></div>
+    <div class="line"><span class="label">邮箱</span>2023302061214@whu.edu.cn</div>
     <div class="line"><span class="label">微信</span>yyh142857369</div>
     <div class="line"><span class="label">主页</span>github.com/miracleyang-dev</div>
+    <div class="line"><span class="label">方向</span>Generative AI</div>
   </div>
   <img class="photo" src="photo.jpeg" alt="照片">
 </div>
 
 <section>
   <h2>教 育 背 景</h2>
+
   <div class="item">
     <div class="item-head">
-      <span>武汉大学　数据科学与大数据技术（本科）</span>
+      <span>香港中文大学　统计学系（博士）</span>
+      <span class="date">2027.08 入学</span>
+    </div>
+    <div class="edu-line">导师已确认接收，校方正式手续办理中</div>
+  </div>
+
+  <div class="item" style="margin-top:12px;">
+    <div class="item-head">
+      <span>武汉大学　数学与统计学院</span>
       <span class="date">2023.09 – 2027.06（预计）</span>
     </div>
+    <div class="edu-line"><b>专业：</b>数据科学与大数据技术（本科）</div>
     <div class="edu-line"><b>学业情况：</b>专业绩点 3.92 / 4.0（93.8 / 100）　·　专业排名 1 / 63</div>
     <div class="courses">
-      <span class="course-chip">数学分析<span class="sc">91</span></span>
-      <span class="course-chip">高等代数<span class="sc">96</span></span>
-      <span class="course-chip">数值线性代数<span class="sc">94</span></span>
-      <span class="course-chip">实变函数<span class="sc">94</span></span>
-      <span class="course-chip">常微分方程<span class="sc">93</span></span>
       <span class="course-chip">概率论<span class="sc">99</span></span>
       <span class="course-chip">数理统计<span class="sc">97</span></span>
       <span class="course-chip">数值分析<span class="sc">100</span></span>
-      <span class="course-chip">数据结构<span class="sc">98</span></span>
-      <span class="course-chip">Python<span class="sc">96</span></span>
+      <span class="course-chip">实变函数<span class="sc">94</span></span>
       <span class="course-chip">机器学习<span class="sc">90</span></span>
       <span class="course-chip">神经网络<span class="sc">98</span></span>
+      <span class="course-chip">数据结构<span class="sc">98</span></span>
     </div>
   </div>
 </section>
@@ -210,51 +223,38 @@
 
   <div class="item">
     <div class="item-head">
-      <span>生成模型专题：Score / Flow / Drifting</span>
+      <span>生成模型研读：Score / Flow / Drifting</span>
       <span class="date">2026.07 – 2026.08</span>
     </div>
     <ul>
-      <li>沿 NCSN、DDPM、Score-SDE、Flow Matching、Drifting 脉络研读核心论文。</li>
-      <li>推导相关 SDE / ODE 公式，梳理各类生成过程的数学动机。</li>
+      <li>精读 NCSN、DDPM、Score-SDE、Flow Matching 与 Drifting，梳理同一去噪目标在不同假设下被重新推导的脉络；手推前向 / 反向时间 SDE、概率流 ODE 与连续性方程，并逐项核对原文附录。</li>
+      <li>在 1D / 2D toy 上复现 Euler–Maruyama 与概率流 ODE 两类采样器，比较离散误差与采样开销。</li>
     </ul>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <span>面向自然语言处理的神经网络模型比较</span>
+      <span>中文社交媒体性别歧视检测</span>
       <span class="date">2026.02 – 2026.04</span>
     </div>
     <ul>
-      <li>基于 N-gram、RNN、LSTM、Transformer 等搭建统一情感分类流程，开展模型对比与消融。</li>
-      <li>设计 CMLG 多特征融合方案，宏 F1 较基线明显提升。
-        [<a href="https://doi.org/10.5281/zenodo.21104764">DOI</a>]
-        [<a href="https://github.com/miracleyang-dev/cmlg-sexism-detection">源码</a>]
-      </li>
+      <li>在 SWSR 语料上搭建统一流程（文本规范化、拼音 / 五笔特征、分层划分与固定种子），以宏 F1 对比 N-gram、RNN、LSTM、Transformer 与 BERT 微调，并就特征子集与分类器做消融。</li>
+      <li>定位标注噪声为主要瓶颈：三个异构大模型重标全部样本、按多数投票消歧，并在原始 / 清洗两版语料上对照；清洗后 BERT 微调宏 F1 由 0.7824 升至 0.9007（+11.8 pp），拼音 / 五笔此时才成为最优组合。</li>
+      <li>据此设计 CMLG（CKBERT、BGE、拼音、五笔四路嵌入 + 加性注意力 + Bi-GRU）；独作预印本《Gender Antagonism Detection in Chinese Social Media》，Zenodo 2026.07，<a href="https://doi.org/10.5281/zenodo.21104764">DOI: 10.5281/zenodo.21104764</a>。</li>
     </ul>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <span>深度学习在空间多组学中的基准评测</span>
+      <span>空间多组学深度学习基准评测</span>
       <span class="date">2025.10 – 2026.01</span>
     </div>
     <ul>
-      <li>在统一 PyTorch 框架下，对比 GNN、VAE、GAN 在单细胞与 bulk 转录组数据上的表现。</li>
-      <li>探索自监督、对比学习与知识蒸馏在空间多组学跨模态对齐中的应用。</li>
+      <li>调研 ResNet（图像编码）、GNN（空间邻接图）、VAE（隐表示）、GAN（跨模态翻译）在空间多组学中的用法，并梳理自监督、对比学习与知识蒸馏在该任务上的适配方式。</li>
+      <li>在统一的 PyTorch 数据与训练流程下复现选定论文，逐项核对原文报告的指标，记录复现偏差与可能原因。</li>
+      <li>在共享划分与评测代码下对比 GNN / VAE / GAN 在单细胞与 bulk 转录组上的表现，整理成含失效场景的对比报告。</li>
     </ul>
   </div>
-</section>
-
-<section>
-  <h2>开 源 项 目</h2>
-  <ul>
-    <li><b>machine-learning-handbook</b>　整理深度学习基础与数学预备知识的个人知识库。
-      [<a href="https://github.com/miracleyang-dev/machine-learning-handbook">仓库</a>]</li>
-    <li><b>basic-algorithms</b>　涵盖动态规划、图论、字符串、数论方向的 C++ 算法模板集合。
-      [<a href="https://github.com/miracleyang-dev/basic-algorithms">仓库</a>]</li>
-    <li><b>bomb-cat-game</b>　基于 Python + Pygame 的原创卡牌对战游戏。
-      [<a href="https://github.com/miracleyang-dev/bomb-cat-game">仓库</a>]</li>
-  </ul>
 </section>
 
 <div class="bottom-grid">
@@ -262,23 +262,20 @@
     <h2>荣 誉 与 奖 项</h2>
     <div class="awards">
       <div class="award"><span class="yr">2025</span><span class="txt"><b>国家奖学金</b>　教育部</span></div>
-      <div class="award"><span class="yr">2026</span><span class="txt"><b>电工杯（数学建模）</b>　国一等奖</span></div>
-      <div class="award"><span class="yr">2026</span><span class="txt"><b>乙等学业奖学金</b>　武汉大学</span></div>
-      <div class="award"><span class="yr">2026</span><span class="txt"><b>优秀学生</b>　武汉大学</span></div>
-      <div class="award"><span class="yr">2025</span><span class="txt"><b>甲等学业奖学金</b>　武汉大学</span></div>
-      <div class="award"><span class="yr">2025</span><span class="txt"><b>三好学生</b>　武汉大学</span></div>
+      <div class="award"><span class="yr">2026</span><span class="txt"><b>电工杯（数学建模）</b>　国家一等奖</span></div>
       <div class="award"><span class="yr">2025</span><span class="txt"><b>蓝桥杯（算法设计）</b>　省一等奖、国三等奖</span></div>
-      <div class="award"><span class="yr">2025</span><span class="txt"><b>校级优秀寝室长</b>　武汉大学</span></div>
+      <div class="award"><span class="yr">2025</span><span class="txt"><b>甲等学业奖学金</b>　武汉大学</span></div>
+      <div class="award"><span class="yr">2026</span><span class="txt"><b>优秀学生</b>　武汉大学</span></div>
     </div>
   </section>
 
   <section>
     <h2>技 能 与 语 言</h2>
     <div class="skill-grid">
-      <div class="lb">编程语言</div><div class="vl">Python、C / C++、R</div>
-      <div class="lb">机器学习</div><div class="vl">PyTorch、NumPy、Pandas、scikit-learn</div>
-      <div class="lb">工具链</div><div class="vl">Git、LaTeX、Markdown、MkDocs</div>
-      <div class="lb">英语</div><div class="vl">大学英语四、六级；雅思 6.5（各单项均≥6.0）</div>
+      <div class="lb">编程语言</div><div class="vl">Python、C / C++、R、SQL</div>
+      <div class="lb">机器学习</div><div class="vl">PyTorch、scikit-learn、NumPy、Pandas、Matplotlib</div>
+      <div class="lb">工具链</div><div class="vl">Git、LaTeX、Jupyter、Markdown</div>
+      <div class="lb">语言</div><div class="vl">雅思 6.5（各单项 ≥ 6.0）</div>
     </div>
   </section>
 </div>

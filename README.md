@@ -1,21 +1,45 @@
 # 个人简历 / Personal Resume
 
-本项目是我的个人简历源代码仓库。简历采用纯 HTML/CSS 编写，旨在直接通过浏览器打印生成高质量的 PDF 文件。
+本仓库保存我的个人简历源代码。简历用纯 HTML/CSS 手写，不依赖框架、构建工具或外部资源，直接用浏览器打印即可导出 A4 单页 PDF。
 
-## 📖 如何使用
+## 📄 简历版本
 
-1. 克隆本项目到本地：
-   ```bash
-   git clone <你的仓库地址>
-   ```
-2. 使用现代浏览器（如 Chrome、Edge 或 Safari）打开仓库中的 HTML 文件（例如 `resume_en_academic.html`）。
-3. 按下快捷键 `Ctrl + P` (Windows/Linux) 或 `Cmd + P` (Mac) 打开浏览器的打印预览面板。
-4. **推荐的打印设置**：
+| 文件 | 语言 | 说明 |
+| --- | --- | --- |
+| `resume_zh_academic.html` | 中文 | 学术 / 科研方向，含证件照 |
+| `resume_en_academic.html` | 英文 | Academic / research track |
+
+两版均为 **A4 单页** 排版（`@page` 边距 12mm × 15mm），内容包含教育背景、科研经历、奖项与技能；正文间距已调至接近满页，多余空白很少。
+
+## 🖨 导出 PDF
+
+1. 用 Chrome / Edge / Safari 打开要导出的 HTML 文件。
+2. 按 `Ctrl + P`（Windows/Linux）或 `Cmd + P`（Mac）打开打印预览。
+3. **推荐的打印设置**：
    - **目标打印机 (Destination)**：另存为 PDF (Save as PDF)
-   - **边距 (Margins)**：无 (None) —— 这能保证设计好的排版填满页面
-   - **背景图形 (Background graphics)**：✅ 勾选 —— 开启此项以确保背景颜色和设计元素正常显示
-   - **页眉和页脚 (Headers and footers)**：❌ 取消勾选 —— 防止浏览器自动添加网址、日期等默认信息
-5. 点击“保存”，即可生成最终用于投递的 PDF 格式简历。
+   - **纸张 (Paper size)**：A4，缩放 (Scale) 100%
+   - **边距 (Margins)**：默认 (Default) —— 页面边距已在 HTML 的 `@page` 规则里设好，选「无 (None)」会覆盖 CSS 边距、内容顶到纸边
+   - **背景图形 (Background graphics)**：✅ 勾选 —— 确保背景色和装饰线正常输出
+   - **页眉和页脚 (Headers and footers)**：❌ 取消勾选 —— 避免浏览器自动加上网址、日期
+4. 点击「保存」。
+
+> 保存时的默认文件名取自 HTML 的 `<title>`：
+> - 中文版 → `杨永豪_简历_202610.pdf`
+> - 英文版 → `Yonghao_Yang_CV_202610.pdf`
+> 版本更新时同步改 `<title>` 里的年月即可，导出文件名会自动带上。
+
+## 📁 目录结构
+
+```
+.
+├── resume_zh_academic.html   中文简历（A4 单页）
+├── resume_en_academic.html   英文简历（A4 单页）
+├── photo.jpeg                证件照（中文版引用）
+├── README.md
+└── LICENSE
+```
+
+`*.pdf` 已在 `.gitignore` 中忽略，导出的 PDF 不会被提交进仓库；投递前请确认用的是最新一次导出的文件。
 
 ## 📄 协议 (License)
 
